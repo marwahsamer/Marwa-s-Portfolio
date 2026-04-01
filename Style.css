@@ -1,0 +1,266 @@
+@font-face {
+  font-family: 'Quantico';
+  src: url('Fonts/Quantico-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'Quantico';
+  src: url('Fonts/Quantico-Italic.ttf');
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'Quantico';
+  src: url('Fonts/Quantico-Regular.ttf');
+  font-style: italic;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+h1 {
+  color: #500393;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  font-family: 'Quantico', sans-serif;
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+body {
+  margin-top: 10px;
+  width: 100%;
+  height: 100vh;
+  overflow-x: hidden;
+  background: linear-gradient(to right, #f5f0ff, #cbb4ff);
+}
+
+/*........Navigation Bar........*/
+
+.custom-navbar {
+  background-color: #cbb4ff17;
+}
+
+.navbar .nav-link {
+  color: #500393;
+}
+
+.navbar .nav-link:hover {
+  color: #500393;
+  opacity: 0.7;
+}
+
+.contact-btn {
+  border: 2px solid #500393;
+  color: #500393;
+  border-radius: 20px;
+  padding: 5px 18px;
+}
+
+.contact-btn:hover {
+  background-color: #500393;
+  color: white;
+}
+
+/*........About........*/
+#about {}
+
+.main-container {
+  display: flex;
+  gap: 5%;
+  padding: 8%;
+  justify-content: center;
+  align-items: center;
+}
+
+.image img {
+  max-width: 500px;
+  height: auto;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+
+}
+
+.content span {
+  color: #500393;
+  font-weight: bolder;
+}
+
+.social-links i {
+  margin: 10px;
+  font-size: 1.5rem;
+  color: #500393;
+}
+
+.cv-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #500393b9;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+.cv-btn:hover {
+  background-color: #500393;
+}
+
+/*........Education........*/
+#education {}
+
+.education {
+  margin: 10%;
+  padding: 2% 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background-color: white;
+  border-radius: 12px;
+  background-color: white;
+  box-shadow: 0 4px 12px #500393;
+
+}
+
+
+
+/*........Project........*/
+#project{
+
+}
+.project-section {
+  margin: 10%;
+  padding: 2% 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.project-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+
+}
+
+.project-cards .card {
+  box-shadow: 0 4px 12px rgba(80, 3, 147, 0.2);
+
+}
+
+.project-cards h2 {
+  font-size: 24px;
+}
+
+.project-cards p {
+  font-size: small;
+  font-weight: bold;
+}
+
+.btn-primary {
+  background-color: #53188f;
+  border-color: #53188f;
+}
+
+.btn-primary:hover {
+  background-color: #3f0f6f;
+  border-color: #3f0f6f;
+}
+
+
+/*........Form........*/
+#form-section{
+
+}
+form {
+  background: white;
+  margin: 10%;
+  padding: 5% 5%;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(80, 3, 147, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+form label {
+  font-size: 14px;
+  color: #53188f;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+form input {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #53188f;
+  box-shadow: 0 0 0 3px rgba(83, 24, 143, 0.15);
+}
+
+form button {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background-color: #53188f;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background-color: #3f0f6f;
+}
+
+/*........responsive........*/
+@media (max-width:760px) {
+  nav {
+    font-size: 0.8em;
+  }
+
+  .navbar .contact-btn {
+    border: 2px solid #500393;
+    padding: 3px 15px;
+    border-radius: 20px;
+  }
+
+  .main-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .image,
+  .content {
+    width: 80%;
+  }
+
+  .image img {
+    width: 80%;
+  }
+}
